@@ -1,33 +1,34 @@
-# NLP Fundamentals & Practical Exercises
+# 🧠 NLP Fundamentals & Practical Exercises
 
-## Overview
+A collection of **Natural Language Processing (NLP) programs** built using Python to practice text processing, feature extraction, language modelling and machine learning-based text classification.
 
-A collection of hands-on Natural Language Processing (NLP) implementations using Python and machine learning, developed as part of my AI and ML learning journey to strengthen practical knowledge and problem-solving skills.
+## 📂 Projects
 
-## Implementations
+- 📝 **Rule-Based vs. ML Text Classification**
+- 🎬 **Movie Review Sentiment Analysis using Naive Bayes**
+- 🔮 **N-Gram Next-Word Prediction**
+- 📊 **Bag of Words, TF-IDF and Cosine Similarity**
+- 📩 **SMS Spam Detection**
 
-- Rule-Based vs. Machine Learning Text Classification
-- Naive Bayes Sentiment Analysis for Movie Reviews
-- N-Gram Language Model for Next-Word Prediction
-- Bag of Words, TF-IDF and Cosine Similarity
-- SMS Spam Detection
+## 🧠 Concepts Covered
 
-## Technologies Used
+`Text Preprocessing` • `Tokenization` • `Bag of Words` • `TF-IDF` • `N-Grams` • `Naive Bayes` • `Sentiment Analysis` • `Cosine Similarity`
 
-- Python
-- Pandas
-- Scikit-learn
-- Regular Expressions (Regex)
+## 🛠️ Technologies
 
-## Key Skills
+- 🐍 Python
+- 🐼 Pandas
+- 🤖 Scikit-learn
+- 🔍 Regular Expressions (Regex)
 
-Text preprocessing, tokenization, feature extraction, text classification, language modelling, sentiment analysis and model evaluation.
+## 🎯 Purpose
 
-## Project Status
+This repository documents my hands-on practice in applying **Natural Language Processing and Machine Learning techniques to practical text-based problems**.
 
-Ongoing — regularly updated with new NLP concepts and practical implementations.
+## 🚀 Project Status
 
-## Author
+Continuously updated with new NLP concepts and practical implementations.
 
-**Rozina Sheereen**  
-AI & ML Enthusiast | Passionate about continuous learning
+---
+
+⭐ **Explore the individual Python programs to view their implementations.**
